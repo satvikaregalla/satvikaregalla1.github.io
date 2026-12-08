@@ -1,8 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gnana Satvika Regalla | Portfolio</title>
-<meta name="description" content="Portfolio of Gnana Satvika Regalla, CSE (Data Science) student.">
+<meta property="og:type" content="website"><meta property="og:title" content="Satvika Regalla | Portfolio">
+<meta property="og:description" content="CSE (Data Science) student building across software development, AI, blockchain, and web technologies.">
+<meta property="og:image" content="https://satvikaregalla.github.io/satvikaregalla1.github.io/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://satvikaregalla.github.io/satvikaregalla1.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<title>Satvika Regalla | Portfolio</title>
+<meta name="description" content="Portfolio of Satvika Regalla, CSE (Data Science) student.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fafaf9;--surface:#fff;--text:#16181d;--body:#2c303a;--muted:#5b616e;--line:#e4e4e7;--accent:#2f4bd8;--soft:#eef1fe;--chip:#2339a8;--r:10px;--sh:0 1px 2px rgba(16,24,40,.05),0 4px 14px rgba(16,24,40,.04);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -88,26 +92,24 @@ main{counter-reset:s}.section h2{counter-increment:s;font-size:clamp(1.7rem,3vw,
 .b-top{top:22px;left:22px;right:auto;animation:inL2 .9s .35s cubic-bezier(.2,.8,.2,1) both}.b-bot{bottom:22px;right:22px;left:auto;text-align:right;animation:inR2 .9s .6s cubic-bezier(.2,.8,.2,1) both}
 @keyframes inL2{from{opacity:0;transform:translateX(-36px)}to{opacity:1;transform:none}}@keyframes inR2{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
 @media(max-width:720px){.b-top{left:18px;top:18px}.b-bot{right:18px;bottom:18px}.badge strong{font-size:.92rem}}
+.hero-in{grid-template-columns:1fr;max-width:760px}
 </style></head><body>
-<header class="nav"><div class="wrap nav-in"><a href="#home" class="logo" aria-label="Home">GSR</a>
+<header class="nav"><div class="wrap nav-in"><a href="#home" class="logo" aria-label="Home">SR</a>
 <button class="burger" id="bg" aria-expanded="false" aria-controls="menu">Menu</button>
-<nav id="menu" aria-label="Primary"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><span id="navres"></span></nav></div></header>
+<nav id="menu" aria-label="Primary"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><span id="navres"></span></nav></div></header>
 <main>
 <section id="home" class="hero"><div class="wrap hero-in"><div>
-<p class="eyebrow">Hyderabad, Telangana, India</p><h1>Hi, I'm Gnana Satvika Regalla.</h1>
+<p class="eyebrow">Hyderabad, Telangana, India</p><h1>Hi, I'm Satvika Regalla.</h1>
 <p class="lead">Computer Science Engineering (Data Science) student building projects across software development, AI, blockchain, and web technologies.</p>
 <p class="muted">I enjoy turning ideas into practical solutions while continuously learning and exploring new technologies.</p>
 <div class="actions" id="heroacts"></div></div>
-<figure class="portrait"><img src="photo.jpg" width="560" height="700" alt="Portrait of Gnana Satvika Regalla, smiling in a cream shirt">
-<div class="badge b-top"><small>Studying</small><strong>B.Tech CSE (Data Science)</strong><span>Geethanjali College Of Technology</span></div>
-<div class="badge b-bot"><small>Based in</small><strong>Hyderabad, Telangana</strong><span>Software · AI · Blockchain</span></div></figure></div></section>
+</div></section>
 <section id="about" class="section"><div class="wrap"><h2>About Me</h2><div class="about">
 <p>I'm a Computer Science Engineering (Data Science) student interested in software development, AI, blockchain, and emerging technologies. I enjoy building practical projects and learning through hands-on development.</p>
-<p>My projects have given me experience working with Java, Python, SQL, React, Node.js, Express.js, FastAPI, MySQL, Ethereum, Solidity, Ethers.js, IPFS, and Hugging Face Transformers.</p>
-<p>Alongside technology, I have experience in design, content creation, social media, and event work through TEDxGeethanjaliCET, Kukdukoo KIDS Festival, and independent Instagram content creation.</p></div></div></section>
+<p>My projects have given me experience working with Java, Python, SQL, React, Node.js, Express.js, FastAPI, and MySQL.</p>
+</div></div></section>
 <section id="skills" class="section"><div class="wrap"><h2>Skills</h2><div class="grid g3" id="sk"></div></div></section>
 <section id="projects" class="section"><div class="wrap"><h2>Selected Projects</h2><div class="grid g2" id="pr"></div></div></section>
-<section id="experience" class="section"><div class="wrap"><h2>Experience &amp; Leadership</h2><div id="ex"></div></div></section>
 <section id="education" class="section"><div class="wrap"><h2>Education</h2><ul class="edu" id="ed"></ul></div></section>
 <section id="contact" class="section"><div class="wrap"><h2>Let's Connect</h2><div class="contact"><div>
 <p class="lead">I'm always interested in learning, building, collaborating, and exploring new opportunities.</p>
@@ -115,20 +117,16 @@ main{counter-reset:s}.section h2{counter-increment:s;font-size:clamp(1.7rem,3vw,
 <form class="card form" id="fm"><label>Name<input name="n" required autocomplete="name"></label><label>Email<input name="e" type="email" required autocomplete="email"></label><label>Message<textarea name="m" rows="4" required></textarea></label>
 <button class="btn btn-p" type="submit">Send Message</button><p class="note">This opens your email app with the message prefilled; nothing is sent from this site.</p></form></div></div></section>
 </main>
-<footer class="footer"><div class="wrap"><div><strong>GNANA SATVIKA REGALLA</strong><p class="muted">Computer Science Engineering (Data Science)</p></div><div class="fl" id="fl"></div><p class="muted copy">© 2026 Gnana Satvika Regalla</p></div></footer>
+<footer class="footer"><div class="wrap"><div><strong>SATVIKA REGALLA</strong><p class="muted">Computer Science Engineering (Data Science)</p></div><div class="fl" id="fl"></div><p class="muted copy">© 2026 Satvika Regalla</p></div></footer>
 <script>
 // Add real URLs here; empty ones are hidden automatically.
 var L={email:"satvikaregalla1@gmail.com",linkedin:"",github:"",resume:""};
-var SK={"Programming":["Java","Python","C","JavaScript","SQL"],"Web & Backend":["React.js","Node.js","Express.js","FastAPI","REST APIs"],"Databases & Tools":["MySQL","Git","GitHub","VS Code"],"Blockchain":["Solidity","Ethereum","Web3","Smart Contracts","ERC-20","ERC-721","Ethers.js","MetaMask","IPFS","Pinata"],"AI":["Python","Hugging Face Transformers","Natural Language Processing","Named Entity Recognition","Large Language Models","LLM Security","AI Governance","Data Sanitization","Threat Intelligence"],"Core":["Data Structures & Algorithms","Object-Oriented Programming","Problem Solving","Database Management"]};
+var SK={"Programming":["Java","Python","C","JavaScript","SQL"],"Web & Backend":["React.js","Node.js","Express.js","FastAPI","REST APIs"],"Databases & Tools":["MySQL","Git","GitHub","VS Code"],"Blockchain":["Blockchain"],"Core":["Data Structures & Algorithms","Object-Oriented Programming","Problem Solving","Database Management"]};
 var PR=[
 {t:"FitLife – Gym Kiosk",k:["Java","Java Standard Library"],d:"A console-based gym kiosk application that allows members to check in, view their membership history, upgrade memberships, and access gym information. Built to strengthen Java programming and problem-solving skills.",f:["Member check-in","Membership history","Membership upgrades","Gym information"],g:"",l:""},
 {t:"Stock Sense – Inventory & Warehouse Management System",k:["React","Node.js","Express.js","MySQL"],d:"A full-stack inventory management system designed to manage products, warehouses, suppliers, categories, and stock movements. Built with REST APIs and MySQL, with validation and transactional workflows for handling receipts, deliveries, transfers, and stock adjustments.",f:["Product management","Warehouse management","Supplier management","Category management","Stock movements","REST APIs","MySQL","Transactional workflows"],g:"",l:""},
 {t:"RepuChain – Blockchain-Based Campus Reputation System",k:["Ethereum","Solidity","Web3","React","Ethers.js","ERC-20","ERC-721","IPFS/Pinata","MetaMask"],d:"A decentralized campus reputation platform built on Ethereum to create transparent, tamper-resistant, and verifiable records of student achievements and participation.",f:["Teacher proposal and approval workflow","Role-based access control","CAMP ERC-20 reputation tokens","ERC-721 achievement badges","Bronze, Silver, and Gold milestones","MetaMask wallet integration","Ethereum Sepolia","IPFS/Pinata metadata storage"],g:"",l:""},
 {t:"Shield AI – Enterprise AI Governance Firewall",k:["React","FastAPI","Python","Hugging Face Transformers"],d:"An AI-powered security layer designed to protect sensitive information before it is processed by Large Language Models (LLMs).",f:["Named Entity Recognition","Regex-based detection","Sensitive data identification","Data sanitization","LLM security","Risk assessment","Threat intelligence","Secure document processing","PDF, DOCX, and TXT processing","Privacy-preserving AI workflows"],g:"",l:""}];
-var EX=[
-{o:"Instagram / Content Creation",r:"Independent Content Creator",d:"Independently managed an Instagram page for over a year, focusing on content creation, creative strategy, and audience engagement. Used content analytics and performance insights to experiment with different formats and improve reach and engagement.",st:[["208K+","accounts reached in the last 90 days"],["70%+","reach from non-followers"]],s:["Content Creation","Creative Strategy","Audience Engagement","Analytics"]},
-{o:"TEDxGeethanjaliCET",r:"Design Lead",d:"Working as a Design Lead, contributing to the design, deployment, and management of the website along with the overall visual identity of the event. Also involved in branding, social media creatives, and event visuals while collaborating with the team and working within real-world deadlines.",s:["UI/UX Design","Web Design","Website Management","Website Deployment","Graphic Design","Branding","Visual Design","Social Media Design","Team Leadership"]},
-{o:"Kukdukoo Kids Festival",r:"Volunteer – Content Team",d:"Contributed to the content team for a two-day festival, creating and managing promotional content for social media. Supported content planning and creative communication while collaborating with the team in a fast-paced event environment.",s:["Content Creation","Content Planning","Social Media","Creative Communication","Teamwork","Event Management"]}];
 var ED=[["Geethanjali College Of Technology","Bachelor of Technology, Computer Science Engineering (Data Science)","2024–2028"],["Resonance Junior College","Intermediate – MPC","2022–2024"],["Johnson Grammar School","I.C.S.E","2012–2022"]];
 var $=function(i){return document.getElementById(i)};
 function a(u,t,c){return u?'<a class="'+(c||"btn")+'" href="'+u+'" target="_blank" rel="noopener noreferrer">'+t+'</a>':""}
@@ -137,7 +135,6 @@ $("navres").innerHTML=a(L.resume,"View Resume","btn btn-p btn-s");
 $("heroacts").innerHTML='<a class="btn btn-p" href="#projects">View My Projects</a>'+a(L.github,"GitHub")+a(L.linkedin,"LinkedIn")+a(L.resume,"Resume");
 $("sk").innerHTML=Object.keys(SK).map(function(k){return'<article class="card"><h3>'+k+"</h3>"+ch(SK[k])+"</article>"}).join("");
 $("pr").innerHTML=PR.map(function(p){return'<article class="card proj"><h3>'+p.t+"</h3>"+ch(p.k)+"<p>"+p.d+"</p><h4>Key features</h4><ul class='feat'>"+p.f.map(function(i){return"<li>"+i+"</li>"}).join("")+"</ul><div class='actions'>"+a(p.g,"GitHub","btn btn-s")+a(p.l,"Live Demo","btn btn-p btn-s")+"</div></article>"}).join("");
-$("ex").innerHTML=EX.map(function(e){return'<article class="card exp"><div class="eh"><h3>'+e.o+'</h3><span class="role">'+e.r+"</span></div><p>"+e.d+"</p>"+(e.st?'<div class="stats">'+e.st.map(function(s){return"<div><strong>"+s[0]+"</strong><span>"+s[1]+"</span></div>"}).join("")+"</div>":"")+ch(e.s)+"</article>"}).join("");
 $("ed").innerHTML=ED.map(function(e){return"<li><div><h3>"+e[0]+'</h3><p class="muted">'+e[1]+'</p></div><span class="yrs">'+e[2]+"</span></li>"}).join("");
 $("cl").innerHTML='<li><span>Email</span><a href="mailto:'+L.email+'">'+L.email+"</a></li>"+(L.linkedin?"<li><span>LinkedIn</span>"+a(L.linkedin,"Profile","")+"</li>":"")+(L.github?"<li><span>GitHub</span>"+a(L.github,"Profile","")+"</li>":"");
 $("fl").innerHTML='<a href="mailto:'+L.email+'">Email</a>'+a(L.linkedin,"LinkedIn","")+a(L.github,"GitHub","");
